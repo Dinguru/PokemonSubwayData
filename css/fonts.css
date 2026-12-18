@@ -1,0 +1,15 @@
+@font-face{font-family:'Noto Sans KR';font-weight:400;font-display:swap;src:url(../fonts/noto-sans-kr-korean-400-normal.woff2) format('woff2');unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3,U+3000-303F}
+@font-face{font-family:'Noto Sans KR';font-weight:400;font-display:swap;src:url(../fonts/noto-sans-kr-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+@font-face{font-family:'Noto Sans KR';font-weight:700;font-display:swap;src:url(../fonts/noto-sans-kr-korean-700-normal.woff2) format('woff2');unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3,U+3000-303F}
+@font-face{font-family:'Noto Sans KR';font-weight:700;font-display:swap;src:url(../fonts/noto-sans-kr-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+@font-face{font-family:'Nanum Gothic';font-weight:400;font-display:swap;src:url(../fonts/nanum-gothic-korean-400-normal.woff2) format('woff2');unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3,U+3000-303F}
+@font-face{font-family:'Nanum Gothic';font-weight:400;font-display:swap;src:url(../fonts/nanum-gothic-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+@font-face{font-family:'Nanum Gothic';font-weight:700;font-display:swap;src:url(../fonts/nanum-gothic-korean-700-normal.woff2) format('woff2');unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3,U+3000-303F}
+@font-face{font-family:'Nanum Gothic';font-weight:700;font-display:swap;src:url(../fonts/nanum-gothic-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+@font-face{font-family:'Gowun Dodum';font-weight:400;font-display:swap;src:url(../fonts/gowun-dodum-korean-400-normal.woff2) format('woff2');unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3,U+3000-303F}
+@font-face{font-family:'Gowun Dodum';font-weight:400;font-display:swap;src:url(../fonts/gowun-dodum-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+@font-face{font-family:'Jua';font-weight:400;font-display:swap;src:url(../fonts/jua-korean-400-normal.woff2) format('woff2');unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3,U+3000-303F}
+@font-face{font-family:'Jua';font-weight:400;font-display:swap;src:url(../fonts/jua-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+@font-face{font-family:'Do Hyeon';font-weight:400;font-display:swap;src:url(../fonts/do-hyeon-korean-400-normal.woff2) format('woff2');unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7A3,U+3000-303F}
+@font-face{font-family:'Do Hyeon';font-weight:400;font-display:swap;src:url(../fonts/do-hyeon-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF,U+2212}
+@font-face{font-family:'Pretendard';font-weight:100 900;font-display:swap;src:url(../fonts/PretendardVariable.woff2) format('woff2')}
