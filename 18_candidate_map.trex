@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest manifest-version="0.1" xmlns="http://www.tableau.com/xml/extension_manifest">
+  <worksheet-extension id="com.busansubway.pokemondata.cmap" extension-version="1.0.0">
+    <default-locale>en_US</default-locale>
+    <name resource-id="name"/>
+    <description>부산 지하철 포켓몬 행사 대시보드: 후보역 지도</description>
+    <author name="Busan Subway Dashboard" email="owner@example.com" organization="Personal" website="https://www.example.com"/>
+    <min-api-version>1.12</min-api-version>
+    <source-location>
+      <url>http://localhost:8765/Samples/Viz/PokemonSubwayData/18_candidate_map.html</url>
+    </source-location>
+    <icon>iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAYUlEQVR4XmNgoBAwIutXccj/T4x5dw5MhOtjgmkgVjMIIKsFG0CM5tvte8EY3UK4C8gFeA1AtxUboK0LiAEYLiDG2chgEHqBVECxF+BpmpjUiAxg+QHuAuQMQgiQopYgAAD0pyB5Z3BgXwAAAABJRU5ErkJggg==</icon>
+    <context-menu>
+      <configure-context-menu-item/>
+    </context-menu>
+    <encoding id="date">
+      <display-name>날짜 (년월일, 정확한 날짜)</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+        <role-type>continuous-dimension</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+    </encoding>
+    <encoding id="station">
+      <display-name>역 (역명)</display-name>
+      <role-spec>
+        <role-type>discrete-dimension</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+    </encoding>
+    <encoding id="riders">
+      <display-name>하차 인원</display-name>
+      <role-spec>
+        <role-type>continuous-measure</role-type>
+        <role-type>discrete-measure</role-type>
+      </role-spec>
+      <fields max-count="1"/>
+    </encoding>
+  </worksheet-extension>
+  <resources>
+    <resource id="name">
+      <text locale="en_US">후보역 지도</text>
+    </resource>
+  </resources>
+</manifest>
